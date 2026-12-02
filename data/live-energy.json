@@ -3,9 +3,9 @@
   "source": "Bundesnetzagentur | SMARD.de",
   "region": "50Hertz",
   "resolution": "quarterhour",
-  "generatedAt": "2026-12-01T19:59:52.518Z",
-  "windTimestamp": 1796153400000,
-  "windMWh": 1677.18,
-  "gridLoadTimestamp": 1796153400000,
-  "gridLoadMWh": 3570.48
+  "generatedAt": "2026-12-02T15:56:53.071Z",
+  "windTimestamp": 1796225400000,
+  "windMWh": 1375.7,
+  "gridLoadTimestamp": 1796225400000,
+  "gridLoadMWh": 3763.65
 }
